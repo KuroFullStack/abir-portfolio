@@ -75,14 +75,6 @@ Every `git push` to `main` now redeploys your site within ~1 minute.
 
 ---
 
-## Custom domain (optional, later)
-
-Hosting is free, but a domain name (e.g. `abirhossain.dev`) costs ~$10–15/year
-from a registrar. Once you own one, add it in your host's dashboard
-(Vercel/Cloudflare → project → Domains) — SSL is automatic and free.
-
----
-
 ## Updating content
 
 Everything is in `src/portfolio.jsx`:
